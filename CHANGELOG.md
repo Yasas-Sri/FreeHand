@@ -14,6 +14,8 @@ All notable changes to Freehand are recorded here. The format follows
   before stopping the local service. Unsigned Mac previews offer the matching official installer instead.
 - Desktop publishing joins all native builds into one verified release draft with both Mac architectures in the update
   manifest, Linux AppImage/deb/RPM entries and desktop checksums, without overwriting existing releases.
+- `/review`, `/init` and your own slash commands no longer say "No command" when their arguments start on a
+  new line or after a tab.
 
 ## [0.1.1] - 2026-12-03
 
